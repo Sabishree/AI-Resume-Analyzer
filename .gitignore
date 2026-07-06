@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Uploaded resumes (don't commit real user files)
+uploads/*
+!uploads/.gitkeep
+
+# Database
+database/*.db
+
+# OS/editor
+.DS_Store
+.vscode/

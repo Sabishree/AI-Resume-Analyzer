@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+PyPDF2
+python-docx
+pandas
+requests
+google-generativeai>=0.8.3
