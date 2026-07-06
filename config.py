@@ -37,7 +37,12 @@ DATABASE_PATH = os.path.join(os.path.dirname(__file__), "database", "resume_anal
 # ---------------------------------------------------------------------------
 # LLM / Gemini settings
 # ---------------------------------------------------------------------------
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+import streamlit as st
+
+try:
+    GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
+except Exception:
+    GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
 # Basic startup check helper (used later once AI module is built)
